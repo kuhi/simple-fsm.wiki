@@ -14,4 +14,4 @@ More info on contributors and developers in the [Members](https://github.com/kuh
 - HTML5, Bootstrap for the front-end
 - XML and XSLT for the input processing
 
-More info on technologies in the [Documentation](https://github.com/kuhi/simple-fsm/wiki/Members) section.
+More info on technologies in the [Documentation](https://github.com/kuhi/simple-fsm/wiki/Documentation) section.
