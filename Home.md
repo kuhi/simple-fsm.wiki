@@ -3,8 +3,8 @@
 This project is a part of the PB138 (Moderní značkovací jazyky a jejich aplikace) course.
 
 This project is a group effort with the main two developers being:
-- Jakub Kohút (https://github.com/kuhi)
-- Marek Vančík (https://github.com/MarekVan)
+- Jakub Kohút (https://github.com/kuhi) - Front-end developer, Wiki administrator 
+- Marek Vančík (https://github.com/MarekVan) - Back-end developer, Project overseer
 
 More info on contributors and developers in the [Members](https://github.com/kuhi/simple-fsm/wiki/Members) section.
 
