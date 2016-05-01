@@ -15,4 +15,7 @@ More info on contributors and developers in the Members section.
 - XML and XSLT for the input processing
 
 ## Documentation
-
+# More...
+- [Overview](https://github.com/kuhi/simple-fsm/wiki/Overview)
+- [Input](https://github.com/kuhi/simple-fsm/wiki/Input)
+- [Output](https://github.com/kuhi/simple-fsm/wiki/Output)
