@@ -1,0 +1,1 @@
+The input is in the form of an State Chart XML Document (https://www.w3.org/TR/scxml/) and a schema for defining Finite State Machines that is provided later in this documentation
