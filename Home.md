@@ -6,7 +6,7 @@ This project is a group effort with the main two developers being:
 - Jakub Kohút (https://github.com/kuhi)
 - Marek Vančík (https://github.com/MarekVan)
 
-More info on contributors and developers in the Members section.
+More info on contributors and developers in the [Members](https://github.com/kuhi/simple-fsm/wiki/Members) section.
 
 ## Technologies
 
