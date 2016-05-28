@@ -3,9 +3,9 @@ The input is in the form of a FSM-XML aka Finite State Machine XML. It defines s
 
 ```xml
 <fsm>
-<state id="0" type="r" label="initial">  
-<transition under="a">0</transition>  
-</state>  
+    <state id="0" type="r" label="initial">  
+        <transition under="a">0</transition>  
+    </state>  
 </fsm>
 ```
 ***
