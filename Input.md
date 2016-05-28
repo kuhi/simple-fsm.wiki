@@ -7,7 +7,7 @@ The input is in the form of a FSM-XML aka Finite State Machine XML. It defines s
 <transition under="a">0</transition>  
 </state>  
 </fsm>
-
+```
 ***
 
 ## Input words
